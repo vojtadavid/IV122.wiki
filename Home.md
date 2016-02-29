@@ -1,6 +1,6 @@
 Welcome to the IV122 wiki!
 
-
+<code>
 def collatz_pocet_kroku(n):
     pocet_kroku = 0
     while(n!=1):
@@ -11,3 +11,4 @@ def collatz_pocet_kroku(n):
         else:
             n = 3*n +1
     return pocet_kroku
+</code>
